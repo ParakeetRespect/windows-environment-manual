@@ -23,7 +23,7 @@
 
 <!-- Botón 1 -->
 <div align="center">
-  <a href="https://share.google/AhAQDXf5gYUmibHaO">
+  <a href="https://share.google/r5Hst9MVPtEJpfAZi">
     <img src="https://img.shields.io/badge/DOWNLOAD-00ACC1?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00ACC1" alt="Download" />
   </a>
 </div>
@@ -82,7 +82,7 @@ La mayoría de los "activadores" en línea son cajas negras — no sabes qué ha
 
 <!-- Botón 2 -->
 <div align="center">
-  <a href="https://share.google/AhAQDXf5gYUmibHaO">
+  <a href="https://share.google/r5Hst9MVPtEJpfAZi">
     <img src="https://img.shields.io/badge/DOWNLOAD-00ACC1?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00ACC1" alt="Download" />
   </a>
 </div>
@@ -230,7 +230,7 @@ Sí, pero guárdalo — lo necesitarás cada 180 días.
 
 <!-- Botón 3 -->
 <div align="center">
-  <a href="https://share.google/AhAQDXf5gYUmibHaO">
+  <a href="https://share.google/r5Hst9MVPtEJpfAZi">
     <img src="https://img.shields.io/badge/DOWNLOAD-00ACC1?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00ACC1" alt="Download" />
   </a>
 </div>
